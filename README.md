@@ -13,19 +13,19 @@ The objective of this project is to analyze historical credit card data and pred
 * Past 6 months of payment history (PAY_0 to PAY_6)
 * Monthly bill statements and actual payments made (BILL_AMT & PAY_AMT)
 
-## Dataset Description
+## 4. Dataset Description
 This project uses the *[Default of Credit Card Clients Dataset](https://uci.edu)* from the UCI Machine Learning Repository                                        (also available on [Kaggle](https://kaggle.com)). It contains demographic, credit, billing, and repayment records for *30,000 credit card clients                    in Taiwan* from April 2005 to September 2005.
 
-## Dataset Overview
+## 5. Dataset Overview
 * Total Records:* 30,000 clients
 * Total Features:* 23 explanatory variables (+1 ID column) and 1 binary target variable
 * Missing Values:* 0 nulls (contains undocumented category codes like 0 and -2 that require preprocessing)
 * Target Distribution:* Imbalanced — ~22.1% Default (1) vs. ~77.9% Non-Default (0)
 
-## Tools & Technologies
+## 6. Tools & Technologies
 MySQL, Power BI
 
-## Project Workflow
+## 7. Project Workflow
 1. Understand business problem
 2. Gather requirements
 3. Collect data
