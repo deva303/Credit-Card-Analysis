@@ -1,2 +1,37 @@
 # Credit-Card-Analysis
+
+## 1. Project Overview
 End-to-End Data Analytics Project on the Default of Credit Card Clients dataset using SQL (MySQL) and Power BI. Includes data exploration, data cleaning, data validation, interactive dashboard development, and business insights.
+
+## 2. Business Problem
+Credit card companies lose money when customers fail to pay their monthly dues on time a situation known as credit default. For a bank or lender, knowing in advance which customers might miss their next payment helps them manage financial risk, decide safe credit limits, and reduce bad debt. Relying only on basic rules        (like checking a single month's bill) often misses gradual changes in a customer's spending and repayment habits over time.
+
+## 3. Project Objective
+The objective of this project is to analyze historical credit card data and predict whether a client will default on their payment next month  using:
+* Customer demographics (age, gender, education, marital status)
+* Given credit limit (LIMIT_BAL)
+* Past 6 months of payment history (PAY_0 to PAY_6)
+* Monthly bill statements and actual payments made (BILL_AMT & PAY_AMT)
+
+## Dataset Description
+This project uses the *[Default of Credit Card Clients Dataset](https://uci.edu)* from the UCI Machine Learning Repository                                        (also available on [Kaggle](https://kaggle.com)). It contains demographic, credit, billing, and repayment records for *30,000 credit card clients                    in Taiwan* from April 2005 to September 2005.
+
+## Dataset Overview
+* Total Records:* 30,000 clients
+* Total Features:* 23 explanatory variables (+1 ID column) and 1 binary target variable
+* Missing Values:* 0 nulls (contains undocumented category codes like 0 and -2 that require preprocessing)
+* Target Distribution:* Imbalanced — ~22.1% Default (1) vs. ~77.9% Non-Default (0)
+
+## Tools & Technologies
+MySQL, Power BI
+
+## Project Workflow
+1. Understand business problem
+2. Gather requirements
+3. Collect data
+4. Explore data (EDA)
+5. Clean and prepare data
+6. Analyze data
+7. Visualize data
+8. Generate insights
+9. Present recommendations
