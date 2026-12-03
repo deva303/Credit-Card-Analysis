@@ -1,0 +1,57 @@
+Payment-to-Bill Ratio vs Default Status
+
+
+SELECT
+    default_payment_next_month,
+    COUNT(*) AS total_customers,
+
+    ROUND(
+        SUM(PAY_AMT1) / NULLIF(SUM(BILL_AMT1), 0) * 100,
+        2
+    ) AS payment_bill_ratio_1,
+
+    ROUND(
+        SUM(PAY_AMT2) / NULLIF(SUM(BILL_AMT2), 0) * 100,
+        2
+    ) AS payment_bill_ratio_2,
+
+    ROUND(
+        SUM(PAY_AMT3) / NULLIF(SUM(BILL_AMT3), 0) * 100,
+        2
+    ) AS payment_bill_ratio_3,
+
+    ROUND(
+        SUM(PAY_AMT4) / NULLIF(SUM(BILL_AMT4), 0) * 100,
+        2
+    ) AS payment_bill_ratio_4,
+
+    ROUND(
+        SUM(PAY_AMT5) / NULLIF(SUM(BILL_AMT5), 0) * 100,
+        2
+    ) AS payment_bill_ratio_5,
+
+    ROUND(
+        SUM(PAY_AMT6) / NULLIF(SUM(BILL_AMT6), 0) * 100,
+        2
+    ) AS payment_bill_ratio_6
+
+FROM credit_card_default_raw
+GROUP BY default_payment_next_month
+ORDER BY default_payment_next_month;
+
+
+/*
+Key Findings:
+Non-defaulted customers had a higher payment-to-bill ratio in all six months.
+The non-defaulted group's ratios ranged from 12.10% to 14.65%.
+The defaulted group's ratios ranged from 7.00% to 8.99%.
+The largest difference was observed in Month 2, at 6.19 percentage points.
+Both groups showed an increase in the ratio in Month 6 compared with Month 5.
+
+Interpretation: Defaulted customers had a consistently lower aggregate payment-to-bill ratio than non-defaulted customers. This suggests an association between lower payment coverage and next-month default.
+
+Calculation: Total payment amount divided by total bill amount, multiplied by 100, calculated separately for each target group and month.
+
+Validation: 23,364 non-defaulted customers + 6,636 defaulted customers = 30,000 total records.
+
+Caution: This is a group-level aggregate ratio, not the average of individual customer ratios. The relationship is associative and does not establish causation.      */
