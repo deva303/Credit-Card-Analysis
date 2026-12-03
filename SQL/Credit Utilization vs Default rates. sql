@@ -1,0 +1,34 @@
+Credit Utilization vs Default Status
+
+
+SELECT
+    default_payment_next_month,
+    COUNT(*) AS total_customers,
+
+    ROUND(AVG(BILL_AMT1 / NULLIF(LIMIT_BAL, 0)) * 100, 2) AS utilization_month_1,
+    ROUND(AVG(BILL_AMT2 / NULLIF(LIMIT_BAL, 0)) * 100, 2) AS utilization_month_2,
+    ROUND(AVG(BILL_AMT3 / NULLIF(LIMIT_BAL, 0)) * 100, 2) AS utilization_month_3,
+    ROUND(AVG(BILL_AMT4 / NULLIF(LIMIT_BAL, 0)) * 100, 2) AS utilization_month_4,
+    ROUND(AVG(BILL_AMT5 / NULLIF(LIMIT_BAL, 0)) * 100, 2) AS utilization_month_5,
+    ROUND(AVG(BILL_AMT6 / NULLIF(LIMIT_BAL, 0)) * 100, 2) AS utilization_month_6
+
+FROM credit_card_default_raw
+GROUP BY default_payment_next_month
+ORDER BY default_payment_next_month;
+
+
+/*
+Key Findings:
+Defaulted customers had higher average credit utilization in all six months.
+Non-defaulted customers' average utilization ranged from 29.59% to 40.49%.
+Defaulted customers' average utilization ranged from 39.85% to 49.03%.
+The largest difference was observed in Month 4, at 10.30 percentage points.
+Both groups showed a declining utilization trend from Month 1 to Month 6.
+
+Interpretation: Defaulted customers consistently had higher average credit utilization than non-defaulted customers. This indicates an association between higher credit utilization and next-month default.
+
+Validation: 23,364 non-defaulted customers + 6,636 defaulted customers = 30,000 total records.
+
+Calculation Note: The results represent the average of individual customer utilization ratios, not the ratio of aggregate bills to aggregate credit limits.
+
+Caution: This is an observational, group-level comparison. It does not establish causation.              */
