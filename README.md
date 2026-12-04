@@ -35,3 +35,20 @@ MySQL, Power BI
 7. Visualize data
 8. Generate insights
 9. Present recommendations
+
+## 8. Data Cleaning Decisions
+
+The following actions were completed:
+
+1. Created a separate working table for cleaning.
+2. Added a PRIMARY KEY constraint to the ID column.
+3. Audited NULL values across all columns.
+4. Identified and removed 35 redundant duplicate records.
+5. Validated demographic columns.
+6. Investigated undocumented categorical codes.
+7. Validated repayment status columns.
+8. Checked financial columns for unusual or invalid values.
+9. Validated the binary target column.
+10. Performed final data quality checks.
+
+Undocumented categorical codes were retained rather than deleted or recoded without reliable definitions.
