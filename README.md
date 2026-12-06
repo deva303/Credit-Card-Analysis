@@ -56,7 +56,5 @@ Undocumented categorical codes were retained rather than deleted or recoded with
 
 ## 9. Dashboard Visual
 
-## 📊 Dashboard Preview
-
 ![Credit Card Analysis](<Reports/Dashboard Overview.png>)
 
