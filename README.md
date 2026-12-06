@@ -54,4 +54,9 @@ The following actions were completed:
 Undocumented categorical codes were retained rather than deleted or recoded without reliable definitions.
 
 
-## 9. Dashboard image
+## 9. Dashboard Visual
+
+## 📊 Dashboard Preview
+
+![Credit Card Analysis](<Reports/Dashboard Overview.png>)
+
