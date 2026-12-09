@@ -23,7 +23,7 @@ This project uses the *[Default of Credit Card Clients Dataset](https://uci.edu)
 * Target Distribution:* Imbalanced — ~22.1% Default (1) vs. ~77.9% Non-Default (0)
 
 ## 6. Tools & Technologies
-MySQL, Power BI
+MySQL, Power BI, Excel
 
 ## 7. Project Workflow
 1. Understand business problem
